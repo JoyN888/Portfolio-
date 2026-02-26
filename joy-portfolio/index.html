@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Joy Nath | Data Analyst</title>
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- ================= LOADER ================= -->
+    <div class="loader">
+      <div class="loader-circle"></div>
+    </div>
+
+    <!-- ================= BACKGROUND GLOW ================= -->
+    <div class="glow"></div>
+    <div class="glow glow2"></div>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="nav">
+      <!-- LOGO -->
+      <div class="logo">JN</div>
+
+      <!-- NAV LINKS -->
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Project</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- THEME TOGGLE -->
+      <button id="themeToggle" aria-label="Toggle Theme">
+        <i class="fa-solid fa-sun"></i>
+      </button>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <!-- LEFT SIDE -->
+      <div class="hero-left">
+        <h1 class="hero-title">
+          <span class="typing"></span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Transforming raw data into actionable insights. Skilled in SQL,
+          Python, data visualization, and structured analytics.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary">View Project</a>
+          <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE (Animated Graph) -->
+      <div class="hero-right">
+        <div class="hero-image">
+          <svg viewBox="0 0 500 300" class="hero-graph">
+            <path
+              d="M10 220 L80 190 L150 160 L220 180 L300 130 L380 150 L470 90"
+              fill="none"
+              stroke="#6366f1"
+              stroke-width="4"
+              class="graph-line"
+            />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="section">
+      <h2 class="section-title">What I Do</h2>
+
+      <div class="about-container">
+        <div class="about-card">
+          <i class="fa-solid fa-database"></i>
+          <h4>Data Cleaning</h4>
+          <p>Transforming raw, unstructured data into reliable datasets.</p>
+        </div>
+
+        <div class="about-card">
+          <i class="fa-solid fa-chart-line"></i>
+          <h4>Data Visualization</h4>
+          <p>Creating dashboards and reports that drive business decisions.</p>
+        </div>
+
+        <div class="about-card">
+          <i class="fa-solid fa-brain"></i>
+          <h4>Analytical Thinking</h4>
+          <p>Solving business problems using structured analysis.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECT ================= -->
+    <section id="projects" class="section">
+      <h2 class="section-title">Featured Project</h2>
+
+      <div class="project-card">
+        <h4>Employee Salary Analytics System</h4>
+
+        <p>
+          Structured Employee Management & Salary Analytics system with CRUD
+          operations, database integration, and analytical insights.
+        </p>
+
+        <ul>
+          <li>✔ CRUD operations</li>
+          <li>✔ Structured database integration</li>
+          <li>✔ Salary analytics insights</li>
+          <li>✔ Clean responsive interface</li>
+        </ul>
+
+        <button class="btn primary open-modal">View Project</button>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section">
+      <h2 class="section-title">Let's Connect</h2>
+
+      <div class="contact-container">
+        <p class="email">
+          <i class="fa-solid fa-envelope"></i>
+          joynath825@gmail.com
+        </p>
+
+        <div class="social-icons">
+          <a
+            href="https://www.linkedin.com/in/joy-nath-947524271/"
+            target="_blank"
+          >
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+
+          <a href="https://github.com/JoyN888/" target="_blank">
+            <i class="fa-brands fa-github"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MODAL ================= -->
+    <div class="modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+
+        <h3>Employee Salary Analytics System</h3>
+
+        <p>
+          Structured employee management system featuring salary analytics, CRUD
+          operations, database integration, and clean UI design.
+        </p>
+
+        <a
+          href="https://github.com/JoyN888/employee-salary-analytics"
+          target="_blank"
+          class="btn primary"
+        >
+          View on GitHub
+        </a>
+      </div>
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+      <p>© 2026 Joy Nath | Data Analyst Portfolio</p>
+    </footer>
+
+    <!-- Cursor Glow -->
+    <div class="cursor-glow"></div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
